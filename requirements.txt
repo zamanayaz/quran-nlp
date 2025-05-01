@@ -1,0 +1,4 @@
+bs4
+streamlit-analytics
+deep_translator
+nltk
